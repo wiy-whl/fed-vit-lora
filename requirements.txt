@@ -1,0 +1,9 @@
+flwr[simulation]>=1.13.0
+torch
+torchvision
+transformers
+peft
+datasets
+numpy
+scikit-learn
+accelerate
